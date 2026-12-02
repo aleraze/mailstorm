@@ -1,0 +1,13 @@
+# Never commit real source or secrets into this showcase
+apps/
+packages/
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+docker-compose*.yml
+pnpm-lock.yaml
+package.json
+dist/
+coverage/
