@@ -28,14 +28,17 @@ Ideal for agencies, MSPs, and freelancers who need a serious client without hand
 
 ## Screenshots
 
+![Mailstorm inbox](./screenshots/01-inbox.png)
+
+
 Scrubbed UI captures will live in [`screenshots/`](./screenshots/).  
-*(Placeholders for now — no live addresses or message content.)*
+Personal addresses/names are blurred in the captures below.
 
 
 
 | Area | File |
 |------|------|
-| Account rail + inbox | `screenshots/01-inbox.png` *(coming)* |
+| Account rail + inbox | `screenshots/01-inbox.png` |
 | Composer | `screenshots/02-compose.png` *(coming)* |
 | Settings / OAuth connect | `screenshots/03-settings.png` *(coming)* |
 
