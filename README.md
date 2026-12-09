@@ -126,3 +126,7 @@ Public releases here track **product milestones** (docs & demos), not source dro
 
 Looking for a self-hosted webmail build, white-label client, or IMAP/OAuth integration work?  
 Reach out on **Upwork** or open a GitHub Discussion on this showcase repo.
+
+---
+
+<sub>Powered by [ITS Information Technology Servizi](https://itsos.it)</sub>
